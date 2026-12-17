@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ObscuraX</title>
+  <meta name="description" content="ObscuraX — 403braindenied">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+
+  <!-- Anonymous face in background (no frame) -->
+  <div class="anon-bg" aria-hidden="true">
+    <img src="matrix-face.png" alt="">
+  </div>
+
+  <nav class="dock">
+    <div class="dock-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">ObscuraX</span>
+      </a>
+      <div class="dock-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="https://github.com/Krishna10H" target="_blank" rel="noopener" class="dock-btn">GitHub</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-left">
+        <!-- Your real photo — simple, no heavy frame box -->
+        <div class="photo-simple">
+          <img src="profile.jpg" alt="ObscuraX">
+        </div>
+
+        <div class="hero-info">
+          <p class="handle">// 403braindenied</p>
+          <h1>Obscura<span class="x">X</span></h1>
+          <p class="subtitle">Exploring systems. Building tools. Creating in public.</p>
+
+          <div class="social-row">
+            <a href="https://instagram.com/403braindenied" target="_blank" rel="noopener" class="social-pill">
+              Instagram · @403braindenied
+            </a>
+            <a href="https://www.youtube.com/@403braindenied" target="_blank" rel="noopener" class="social-pill">
+              YouTube · @403braindenied
+            </a>
+          </div>
+
+          <a href="https://github.com/Krishna10H" target="_blank" rel="noopener" class="github-link">
+            github.com/Krishna10H
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <h2>GITHUB PROJECTS</h2>
+      <p>Live from <strong>Krishna10H</strong> — new public repos appear automatically.</p>
+    </div>
+    <div class="project-grid" id="repoGrid">
+      <div class="loading-repos">
+        <div class="loader"></div>
+        <p>Loading repositories...</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <h2>SKILLS & TOOLS</h2>
+      <p>What I work with.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">🔐</div>
+        <h3>Security</h3>
+        <p>Recon, tools, experiments</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">💻</div>
+        <h3>Code</h3>
+        <p>Python, scripting, automation</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🛠</div>
+        <h3>Tools</h3>
+        <p>Building & breaking (ethically)</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📡</div>
+        <h3>Create</h3>
+        <p>Instagram · YouTube · Open source</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-content">
+      <h2>About</h2>
+      <p>
+        ObscuraX — exploring systems, building tools, and sharing in public as <strong>@403braindenied</strong>.
+      </p>
+      <a href="#contact" class="btn-primary">Connect</a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-card">
+      <h2>Get in touch</h2>
+      <p>Find me here.</p>
+      <div class="contact-links">
+        <a href="https://instagram.com/403braindenied" target="_blank" rel="noopener" class="contact-btn">Instagram</a>
+        <a href="https://www.youtube.com/@403braindenied" target="_blank" rel="noopener" class="contact-btn">YouTube</a>
+        <a href="https://github.com/Krishna10H" target="_blank" rel="noopener" class="contact-btn">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>ObscuraX </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
